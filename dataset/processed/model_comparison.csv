@@ -1,0 +1,5 @@
+Model,PageValues,Accuracy,Precision,Recall,F1_Score
+Logistic Regression,Included,0.8513,0.52,0.79,0.62
+Random Forest,Included,0.8988,0.74,0.55,0.63
+Logistic Regression,Removed,0.6338,0.27,0.76,0.4
+Random Forest,Removed,0.8402,0.45,0.09,0.14
